@@ -150,3 +150,4 @@ FakeDopamine/
   перезапускает UI (с попыткой реального респринга там, где он возможен).
 - Исходники интерфейса основаны на Dopamine 3.0.13 (MIT, © Lars Fröder / opa334).
   См. `LICENSE.md`.
+WebRespring.html
